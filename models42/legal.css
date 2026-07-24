@@ -1,0 +1,156 @@
+:root {
+    color-scheme: light;
+    font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    color: #202124;
+    background: #f6f7f9;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    line-height: 1.65;
+}
+
+a {
+    color: #3157c8;
+}
+
+a:hover {
+    color: #1f3f9c;
+}
+
+.site-header {
+    border-bottom: 1px solid #dfe2e7;
+    background: #fff;
+}
+
+.site-header__inner,
+main,
+.site-footer {
+    width: min(920px, calc(100% - 32px));
+    margin: 0 auto;
+}
+
+.site-header__inner {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    min-height: 64px;
+    gap: 20px;
+}
+
+.brand {
+    color: #16181d;
+    font-size: 1.1rem;
+    font-weight: 700;
+    text-decoration: none;
+}
+
+.site-nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 16px;
+    font-size: 0.94rem;
+}
+
+.site-nav a {
+    text-decoration: none;
+}
+
+main {
+    padding: 48px 0 64px;
+}
+
+.document-header {
+    margin-bottom: 30px;
+}
+
+.document-header h1 {
+    margin: 0 0 8px;
+    color: #16181d;
+    font-size: clamp(2rem, 6vw, 3.25rem);
+    line-height: 1.12;
+}
+
+.document-header p {
+    margin: 0;
+    color: #5f6368;
+}
+
+.language-nav {
+    display: flex;
+    gap: 10px;
+    margin: 24px 0 32px;
+}
+
+.language-nav a {
+    padding: 8px 12px;
+    border: 1px solid #c8ccd3;
+    border-radius: 6px;
+    background: #fff;
+    text-decoration: none;
+}
+
+.legal-document {
+    margin-bottom: 32px;
+    padding: 36px;
+    border: 1px solid #dfe2e7;
+    border-radius: 8px;
+    background: #fff;
+}
+
+.legal-document h2 {
+    margin: 0 0 6px;
+    color: #16181d;
+    font-size: 1.65rem;
+    line-height: 1.25;
+}
+
+.legal-document h3 {
+    margin: 30px 0 8px;
+    color: #202124;
+    font-size: 1.15rem;
+}
+
+.legal-document p,
+.legal-document ul {
+    margin-top: 8px;
+}
+
+.legal-document li + li {
+    margin-top: 6px;
+}
+
+.effective-date {
+    margin: 0 0 22px;
+    color: #5f6368;
+}
+
+.site-footer {
+    padding: 0 0 40px;
+    color: #6b7078;
+    font-size: 0.9rem;
+}
+
+@media (max-width: 640px) {
+    .site-header__inner {
+        align-items: flex-start;
+        flex-direction: column;
+        padding: 14px 0;
+    }
+
+    main {
+        padding-top: 32px;
+    }
+
+    .legal-document {
+        padding: 24px 20px;
+    }
+}
