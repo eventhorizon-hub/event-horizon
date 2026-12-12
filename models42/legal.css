@@ -19,6 +19,7 @@ body {
 }
 
 a {
+    overflow-wrap: anywhere;
     color: #3157c8;
 }
 
@@ -99,6 +100,7 @@ main {
 }
 
 .legal-document {
+    overflow-wrap: anywhere;
     margin-bottom: 32px;
     padding: 36px;
     border: 1px solid #dfe2e7;
